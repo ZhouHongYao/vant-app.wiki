@@ -38,5 +38,35 @@ Props：
   <component :is="view"></component>
 </keep-alive>
 ````
+### 如果只想要router-view里面的某个组件被缓存
+````
+// routes 配置
+export default [
+  {
+    path: '/',
+    name: 'home',
+    component: Home,
+    meta: {
+      keepAlive: true // 需要被缓存
+    }
+  }, {
+    path: '/profile',
+    name: 'profile',
+    component: Profile,
+    meta: {
+      keepAlive: false // 不需要被缓存
+    }
+  }
+]
+````
+````
+<keep-alive>
+    <router-view v-if="$route.meta.keepAlive">
+        <!-- 这里是会被缓存的视图组件，比如 Home！ -->
+    </router-view>
+</keep-alive>
+<!-- 这里是不会被缓存的视图组件，比如 Profile！ -->
+<router-view v-if="!$route.meta.keepAlive" />
+````
 生命周期图示
 ![](https://github.com/ZhouHongYao/wikiImg/blob/master/keepAlive/1.png)
