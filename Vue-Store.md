@@ -1,5 +1,7 @@
 通过 vuex + storejs 进行数据存储
 
+npm install storejs -S
+
 store.js 为跨浏览器 localStorage数据存储插件, 依赖 JSON 来序列化数据进行存储
 
 在src目录下 新建store文件夹，其下新建state.js、actions.js、getters.js、mutations.js和index.js （把根目录下store.js 删除）
