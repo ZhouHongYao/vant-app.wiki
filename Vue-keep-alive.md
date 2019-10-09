@@ -1,12 +1,12 @@
 keep-alive是Vue提供的一个抽象组件，用来对组件进行缓存
 
 在需要缓存的router-view组件上包裹keep-alive组件
-
+````
 <keep-alive>
    <!-- 所有路径匹配到的视图组件都会被缓存！ -->
    <router-view /> 
 </keep-alive>
-
+````
 
 被keep-alive包含的组件，会多出两个生命周期的钩子:activated、deactivated
 
