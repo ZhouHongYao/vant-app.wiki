@@ -39,3 +39,4 @@ Props：
 </keep-alive>
 ````
 生命周期图示
+![](https://github.com/ZhouHongYao/wikiImg/blob/master/keepAlive/1.png)
