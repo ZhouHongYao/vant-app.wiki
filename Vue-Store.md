@@ -132,6 +132,7 @@ const store = new Vuex.Store({
 export default store
 ````
 最后在mian.js vue实例中挂载
+![](https://github.com/ZhouHongYao/wikiImg/blob/master/store/1.png)
 
 项目庞大、逻辑繁杂时，就需要分割模块了。
 
