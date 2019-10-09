@@ -2,7 +2,7 @@
 
 [# Vue-Router](https://github.com/ZhouHongYao/vant-app/wiki/vue-router)
 
-[# Vue-Store](https://github.com/ZhouHongYao/vant-app/wiki/store)
+[# Vue-Store](https://github.com/ZhouHongYao/vant-app/wiki/Vue-Store)
 
 
 
