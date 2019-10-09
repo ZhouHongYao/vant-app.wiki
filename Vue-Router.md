@@ -181,3 +181,11 @@ export const asyncRouterMap = [{
 ````
 在路由拦截文件中 permission.js 判断当前用户是否有查看该页面权限 过滤 asyncRouterMap ，再通 过router.addRoutes 方法把路由 添加进去
 
+### 目录结构
+````
+└── router                # 路由目录
+    ├── modules           # 路由子目录
+        ├── news.js       # 子目录路由配置
+    └── index.js          # 路由配置主入口   
+└── permission.js         # 路由拦截
+````
