@@ -68,5 +68,7 @@ export default [
 <!-- 这里是不会被缓存的视图组件，比如 Profile！ -->
 <router-view v-if="!$route.meta.keepAlive" />
 ````
+### activated  ：keep-alive 组件激活时调用，该钩子在服务器端渲染期间不被调用。
+### deactivated  ：keep-alive 组件停用时调用，该钩子在服务器端渲染期间不被调用。
 生命周期图示
 ![](https://github.com/ZhouHongYao/wikiImg/blob/master/keepAlive/1.png)
