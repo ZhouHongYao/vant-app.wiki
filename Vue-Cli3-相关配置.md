@@ -5,6 +5,7 @@ Vue CLI 需要 Node.js 8.9 或更高版本
 npm install -g @vue/cli
 
 ### 新建项目 // vue-cli3
+vue create hello-world
 
 ![](https://github.com/ZhouHongYao/wikiImg/blob/master/cli3/1.png)
 
