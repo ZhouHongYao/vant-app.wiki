@@ -1,10 +1,10 @@
-#.browserslistrc
+### .browserslistrc
 ````
 > 1%
 last 2 versions
 not ie <= 8
 ````
-#babel.config.js 
+### babel.config.js 
 ````
 module.exports = {
   presets: ['@vue/app', [
@@ -19,18 +19,18 @@ module.exports = {
   ]]
 }
 ````
-#main.js 
+### main.js 
 ````
 import '@babel/polyfil'
 ````
-#vue.config.js
+### vue.config.js
 ````
 chainWebpack(config) {
     config.entry.app = ['@babel/polyfil', './src/main.js']
 }
 ````
 
-#package.json
+### package.json
 ````
 "@babel/polyfill": "^7.7.0",
 
