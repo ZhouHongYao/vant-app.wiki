@@ -16,7 +16,8 @@ module.exports = {
       'corejs': '3', // 声明corejs版本
       'useBuiltIns': 'usage'
     }
-  ]]
+  ]],
+  plugins: ['@babel/plugin-transform-runtime']
 }
 ````
 ### main.js 
