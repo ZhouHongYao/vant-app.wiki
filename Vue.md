@@ -9,3 +9,6 @@
 [# Vue-keep-alive](https://github.com/ZhouHongYao/vant-app/wiki/Vue-keep-alive)
 
 [# Vue-Axios](https://github.com/ZhouHongYao/vant-app/wiki/Vue-Axios)
+
+[# Vue-Mock](https://github.com/ZhouHongYao/vant-app/wiki/VUE-MOCK)
+
