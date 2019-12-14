@@ -45,3 +45,26 @@ chainWebpack(config) {
 
 "babel-plugin-transform-object-rest-spread": "^6.26.0",
 ````
+
+简单配置
+
+### package.json
+
+"babel-polyfill": "^6.26.0",
+
+"core-js": "^3.4.1",
+
+### main.js 
+````
+import 'babel-polyfil'
+````
+
+### vue.config.js
+````
+chainWebpack(config) {
+    config.entry.app = ['babel-polyfil', './src/main.js']
+}
+````
+
+
+
