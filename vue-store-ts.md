@@ -33,7 +33,7 @@ class User extends VuexModule implements IUserState {
   }
 
   @Action
-  public setUser(userInfo: IUserState) {
+  public setUser(userInfo: any) {
     this.SET_USER(userInfo)
   }
 }
@@ -55,3 +55,30 @@ export interface IRootState {
 // Declare empty store first, dynamically register all modules later.
 export default new Vuex.Store<IRootState>({})
 ````
+在页面获取、设置
+````
+<script lang="ts">
+import { Component, Vue } from 'vue-property-decorator'
+import { UserModule } from '@/store/modules/user'
+
+@Component
+export default class Dashboard extends Vue {
+  activated() {
+    this.set()
+  }
+  
+  get userInfo() {
+    return UserModule.userInfo
+  }
+
+  set() {
+    const userInfo = {
+      name: 'admin',
+      nickName: 'admin'
+    }
+    UserModule.setUser(userInfo)
+  }
+}
+</script>
+````
+
