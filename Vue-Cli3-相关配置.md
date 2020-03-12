@@ -90,7 +90,7 @@ module.exports = {
     proxy: {
       // detail: https://cli.vuejs.org/config/#devserver-proxy
       '/commonapi': { // 遇见/commonapi才做代理
-        target: `http://apicommontest.hongyantu.com`, // 要访问的跨域的域名
+        target: `http://apicommontest.xxx.com`, // 要访问的跨域的域名
         changeOrigin: true // 开启代理
         // ws:true, // 是否启用websockets
         // pathRewrite: { // commonapi 重写为 commonapi
