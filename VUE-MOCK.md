@@ -4,7 +4,7 @@ install mockjs
 ### 配置
 新建文件夹 mock ，新建mock-server.js，新建 login.js
 
-###login.js
+### login.js
 ````
 const user = {
   account: 'admin',
