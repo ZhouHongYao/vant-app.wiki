@@ -2,7 +2,7 @@
 
 [# Vue-兼容设置](https://github.com/ZhouHongYao/vant-app/wiki/vue-cli3-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%85%BC%E5%AE%B9%E8%AE%BE%E7%BD%AE)
 
-[# Vue-Router](https://github.com/ZhouHongYao/vant-app/wiki/vue-router)
+[# Vue-Router](https://github.com/ZhouHongYao/vant-app/wiki/Vue-Router%EF%BC%88%E8%B7%AF%E7%94%B1%EF%BC%89)
 
 [# Vue-Store](https://github.com/ZhouHongYao/vant-app/wiki/Vue-Store)
 
