@@ -10,5 +10,5 @@
 
 [# Vue-Axios](https://github.com/ZhouHongYao/vant-app/wiki/Vue-Axios)
 
-[# Vue-Mock](https://github.com/ZhouHongYao/vant-app/wiki/VUE-MOCK)
+[# Vue-Mock](https://github.com/ZhouHongYao/vant-app/wiki/Vue-mock%EF%BC%88%E6%A8%A1%E6%8B%9F%E6%95%B0%E6%8D%AE%EF%BC%89)
 
