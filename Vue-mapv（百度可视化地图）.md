@@ -163,8 +163,7 @@ this.map.enableScrollWheelZoom(true) // 开启鼠标滚轮缩放
 
 构造数据
 
-`// 构造数据
-      var data = []
+`     var data = []
       var timeData = []
       function curive(fromPoint, endPoint) {
         var curve = mapv.utilCurve.getPoints([fromPoint, endPoint])
