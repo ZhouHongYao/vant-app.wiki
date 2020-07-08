@@ -1,4 +1,4 @@
-## 安装mock 
+## 安装mapv
 npm install mapv
 
 在目录public 下 index.html 中 引入相关百度地图js（申请相应的百度地图ak）
